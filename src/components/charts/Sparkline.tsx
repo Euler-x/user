@@ -15,7 +15,7 @@ export default function Sparkline({
   data,
   width = 80,
   height = 24,
-  color = "#39FF14",
+  color = "#BC13FE",
   className,
 }: SparklineProps) {
   const pathD = useMemo(() => {

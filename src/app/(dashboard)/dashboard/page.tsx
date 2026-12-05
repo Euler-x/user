@@ -57,7 +57,7 @@ import type { Exchange } from "@/types";
 
 // ── Palette (on-brand) ──────────────────────────────────────────────
 
-const NEON = "#39FF14";
+const NEON = "#BC13FE";
 const CYAN = "#06B6D4";
 const PURPLE = "#8B5CF6";
 const AMBER = "#F59E0B";

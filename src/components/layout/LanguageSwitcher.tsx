@@ -29,7 +29,7 @@ const languages: Language[] = [
   { code: "id", label: "Indonesian", nativeLabel: "Bahasa", flag: "🇮🇩" },
 ];
 
-const STORAGE_KEY = "eulerx-language";
+const STORAGE_KEY = "stackalpha-language";
 
 function getStoredLanguage(): string {
   if (typeof window === "undefined") return "en";

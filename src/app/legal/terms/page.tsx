@@ -30,13 +30,13 @@ export default function TermsPage() {
                 1. Acceptance of Terms
               </h2>
               <p>
-                By accessing or using the EulerX platform (&quot;Platform&quot;),
+                By accessing or using the StackAlpha platform (&quot;Platform&quot;),
                 including its website at{" "}
                 <a
-                  href="https://www.eulerx.io"
+                  href="https://www.stackalpha.xyz"
                   className="text-neon hover:underline"
                 >
-                  www.eulerx.io
+                  www.stackalpha.xyz
                 </a>
                 , APIs, applications, and related services (collectively, the
                 &quot;Service&quot;), you agree to be bound by these Terms of
@@ -46,7 +46,7 @@ export default function TermsPage() {
               <p className="mt-3">
                 These Terms constitute a legally binding agreement between you
                 (&quot;User,&quot; &quot;you,&quot; or &quot;your&quot;) and
-                EulerX (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). We
+                StackAlpha (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). We
                 reserve the right to modify these Terms at any time by posting
                 the revised Terms on the Platform. Your continued use of the
                 Service after any such changes constitutes your acceptance of the
@@ -67,7 +67,7 @@ export default function TermsPage() {
                 2. Service Description
               </h2>
               <p>
-                EulerX provides an automated cryptocurrency trading platform
+                StackAlpha provides an automated cryptocurrency trading platform
                 that leverages artificial intelligence and algorithmic strategies
                 to generate trading signals and execute trades. The Platform
                 connects to Hyperliquid DEX (a decentralized exchange) to
@@ -109,7 +109,7 @@ export default function TermsPage() {
                 3. Non-Custodial Platform
               </h2>
               <p className="text-yellow-400/90 font-medium">
-                EulerX is a strictly non-custodial platform. We never hold,
+                StackAlpha is a strictly non-custodial platform. We never hold,
                 control, manage, or have access to your private keys, wallet
                 seeds, or cryptocurrency funds at any time.
               </p>
@@ -180,7 +180,7 @@ export default function TermsPage() {
                 </li>
               </ul>
               <p className="mt-3">
-                EulerX reserves the right to restrict access to the Service from
+                StackAlpha reserves the right to restrict access to the Service from
                 any jurisdiction at its sole discretion. Users in restricted
                 jurisdictions are strictly prohibited from accessing or using the
                 Platform.
@@ -201,7 +201,7 @@ export default function TermsPage() {
               <p className="mt-3">You agree to:</p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
                 <li>
-                  Create a strong, unique password for your EulerX account
+                  Create a strong, unique password for your StackAlpha account
                 </li>
                 <li>
                   Not share your account credentials or API keys with any third
@@ -284,7 +284,7 @@ export default function TermsPage() {
                 </li>
               </ul>
               <p className="mt-3 text-yellow-400/90 font-medium">
-                You should never invest more than you can afford to lose. EulerX
+                You should never invest more than you can afford to lose. StackAlpha
                 does not provide investment advice, and nothing on the Platform
                 should be construed as financial, investment, tax, or legal
                 advice.
@@ -438,7 +438,7 @@ export default function TermsPage() {
                 10. Limitation of Liability
               </h2>
               <p className="text-yellow-400/90 font-medium uppercase">
-                TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, EULERX AND
+                TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, STACKALPHA AND
                 ITS OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, AND AFFILIATES SHALL
                 NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
                 CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO
@@ -485,7 +485,7 @@ export default function TermsPage() {
                 11. Indemnification
               </h2>
               <p>
-                You agree to indemnify, defend, and hold harmless EulerX and its
+                You agree to indemnify, defend, and hold harmless StackAlpha and its
                 officers, directors, employees, agents, licensors, and service
                 providers from and against any and all claims, liabilities,
                 damages, losses, costs, expenses, or fees (including reasonable
@@ -563,7 +563,7 @@ export default function TermsPage() {
                 All intellectual property rights in the Service, including but not
                 limited to the Platform, software, algorithms, trading
                 strategies, designs, text, graphics, logos, icons, images, audio,
-                video, and data compilations, are owned by or licensed to EulerX
+                video, and data compilations, are owned by or licensed to StackAlpha
                 and are protected by applicable intellectual property laws.
               </p>
               <p className="mt-3">
@@ -617,10 +617,10 @@ export default function TermsPage() {
               <p className="mt-3">
                 You may terminate your account at any time by contacting us at{" "}
                 <a
-                  href="mailto:support@eulerx.io"
+                  href="mailto:support@stackalpha.xyz"
                   className="text-neon hover:underline"
                 >
-                  support@eulerx.io
+                  support@stackalpha.xyz
                 </a>{" "}
                 or through the account settings on the Platform. Upon
                 termination:
@@ -650,7 +650,7 @@ export default function TermsPage() {
               </h2>
               <p>
                 These Terms shall be governed by and construed in accordance with
-                the laws of the jurisdiction in which EulerX is incorporated,
+                the laws of the jurisdiction in which StackAlpha is incorporated,
                 without regard to its conflict of laws principles.
               </p>
               <p className="mt-3">
@@ -667,7 +667,7 @@ export default function TermsPage() {
                 conducted on an individual basis and not as a class action, class
                 arbitration, or other representative action. You waive any right
                 to participate in a class action lawsuit or class-wide
-                arbitration against EulerX.
+                arbitration against StackAlpha.
               </p>
             </section>
 
@@ -677,7 +677,7 @@ export default function TermsPage() {
                 16. Regulatory Compliance
               </h2>
               <p>
-                EulerX is committed to operating in compliance with applicable
+                StackAlpha is committed to operating in compliance with applicable
                 laws and regulations. However, the regulatory landscape for
                 cryptocurrency and decentralized finance is rapidly evolving
                 across jurisdictions.
@@ -692,7 +692,7 @@ export default function TermsPage() {
                   in your jurisdiction
                 </li>
                 <li>
-                  EulerX does not guarantee that the Service is lawful or
+                  StackAlpha does not guarantee that the Service is lawful or
                   available in all jurisdictions
                 </li>
                 <li>
@@ -706,7 +706,7 @@ export default function TermsPage() {
                   notice
                 </li>
                 <li>
-                  EulerX does not provide tax advice, and you are solely
+                  StackAlpha does not provide tax advice, and you are solely
                   responsible for your tax obligations arising from your use of
                   the Service
                 </li>
@@ -723,23 +723,23 @@ export default function TermsPage() {
                 Terms of Service, please contact us at:
               </p>
               <div className="mt-4 p-4 bg-dark-300/50 rounded-lg border border-white/5">
-                <p className="text-white font-medium">EulerX</p>
+                <p className="text-white font-medium">StackAlpha</p>
                 <p className="mt-2">
                   Email:{" "}
                   <a
-                    href="mailto:support@eulerx.io"
+                    href="mailto:support@stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    support@eulerx.io
+                    support@stackalpha.xyz
                   </a>
                 </p>
                 <p className="mt-1">
                   Website:{" "}
                   <a
-                    href="https://www.eulerx.io"
+                    href="https://www.stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    www.eulerx.io
+                    www.stackalpha.xyz
                   </a>
                 </p>
               </div>

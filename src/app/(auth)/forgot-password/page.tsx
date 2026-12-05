@@ -50,7 +50,7 @@ export default function ForgotPasswordPage() {
             >
               <div className="text-center mb-10">
                 <div className="flex justify-center mb-6">
-                  <img src="/logo_dark.png" alt="EulerX" className="h-10 w-auto" />
+                  <img src="https://res.cloudinary.com/dgzxh3ccq/image/upload/v1796486587/5_q7zxsy.jpg" alt="StackAlpha" className="h-10 w-auto" />
                 </div>
                 <h1 className="text-2xl font-bold text-white">Forgot Password</h1>
                 <p className="text-sm text-gray-400 mt-2">

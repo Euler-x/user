@@ -21,23 +21,23 @@ import type { SystemPerformance } from "@/types";
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 const architectureLayers = [
-  { icon: Wallet, title: "Wallet Authorization Layer", desc: "Secure wallet-signed authentication for every execution command.", color: "#39FF14" },
+  { icon: Wallet, title: "Wallet Authorization Layer", desc: "Secure wallet-signed authentication for every execution command.", color: "#BC13FE" },
   { icon: Brain, title: "AI Execution Engine", desc: "Multi-model probabilistic analysis powering every trading decision.", color: "#06B6D4" },
   { icon: TrendingUp, title: "Multi-Exchange Trading Rails", desc: "Execute across HyperLiquid and Bybit from a single interface.", color: "#8B5CF6" },
   { icon: Eye, title: "On-Chain Verification", desc: "Every trade auditable via blockchain transaction hashes.", color: "#F59E0B" },
-  { icon: BarChart3, title: "Performance Analytics", desc: "Real-time PnL, drawdown, and exposure tracking.", color: "#39FF14" },
+  { icon: BarChart3, title: "Performance Analytics", desc: "Real-time PnL, drawdown, and exposure tracking.", color: "#BC13FE" },
 ];
 
 const strategyMethods = [
   { icon: Brain, title: "Statistical Inference", desc: "Probabilistic frameworks for market regime detection and signal generation.", color: "#06B6D4" },
   { icon: Activity, title: "Volatility Analytics", desc: "Adaptive models responding to shifting volatility regimes in real-time.", color: "#8B5CF6" },
   { icon: Timer, title: "Execution Timing", desc: "Precision entry and exit calibrated to liquidity depth and spread conditions.", color: "#F59E0B" },
-  { icon: Shield, title: "Capital Constraints", desc: "Hard limits on drawdown, leverage, and position sizing enforced algorithmically.", color: "#39FF14" },
+  { icon: Shield, title: "Capital Constraints", desc: "Hard limits on drawdown, leverage, and position sizing enforced algorithmically.", color: "#BC13FE" },
 ];
 
 const pricingTiers = [
   {
-    name: "EulerX ATE",
+    name: "StackAlpha ATE",
     price: 100,
     desc: "Complete access to the AI-powered Automated Trading Engine. No tiers, no feature gates — everything included.",
     features: [
@@ -51,7 +51,7 @@ const pricingTiers = [
       "7-Day Free Trial",
     ],
     featured: true,
-    color: "#39FF14",
+    color: "#BC13FE",
   },
 ];
 
@@ -93,11 +93,11 @@ function buildLiveStats(perf: SystemPerformance) {
 }
 
 const securityPrinciples = [
-  { icon: Lock, title: "Wallet-Signed Auth", desc: "Every action cryptographically authorized by wallet owner.", color: "#39FF14" },
+  { icon: Lock, title: "Wallet-Signed Auth", desc: "Every action cryptographically authorized by wallet owner.", color: "#BC13FE" },
   { icon: Shield, title: "Non-Custodial", desc: "Funds never leave your wallet. Zero counterparty risk.", color: "#06B6D4" },
   { icon: Lock, title: "Encrypted Transport", desc: "JWT-based sessions with TLS 1.3 encrypted transport.", color: "#8B5CF6" },
   { icon: Timer, title: "Rate-Limited", desc: "Throttled API access to prevent abuse and overexposure.", color: "#F59E0B" },
-  { icon: FileText, title: "Full Audit Trail", desc: "Every execution cycle logged and verifiable.", color: "#39FF14" },
+  { icon: FileText, title: "Full Audit Trail", desc: "Every execution cycle logged and verifiable.", color: "#BC13FE" },
   { icon: Eye, title: "Open Verification", desc: "Transaction hashes for independent on-chain confirmation.", color: "#06B6D4" },
 ];
 
@@ -132,7 +132,7 @@ function AuroraBackground() {
       <motion.div
         className="absolute w-[800px] h-[800px] rounded-full"
         style={{
-          background: "radial-gradient(circle, rgba(57, 255, 20, 0.12) 0%, transparent 70%)",
+          background: "radial-gradient(circle, rgba(188, 19, 254, 0.12) 0%, transparent 70%)",
           left: "20%",
           top: "-20%",
         }}
@@ -186,7 +186,7 @@ function HeroGrid() {
           className="absolute w-full h-px"
           style={{
             top: `${12 + i * 12}%`,
-            background: "linear-gradient(90deg, transparent, rgba(57, 255, 20, 0.06), transparent)",
+            background: "linear-gradient(90deg, transparent, rgba(188, 19, 254, 0.06), transparent)",
           }}
           initial={{ scaleX: 0, opacity: 0 }}
           animate={{ scaleX: 1, opacity: 1 }}
@@ -200,7 +200,7 @@ function HeroGrid() {
           className="absolute h-full w-px"
           style={{
             left: `${8 + i * 8}%`,
-            background: "linear-gradient(180deg, transparent, rgba(57, 255, 20, 0.04), transparent)",
+            background: "linear-gradient(180deg, transparent, rgba(188, 19, 254, 0.04), transparent)",
           }}
           initial={{ scaleY: 0, opacity: 0 }}
           animate={{ scaleY: 1, opacity: 1 }}
@@ -238,12 +238,12 @@ function HeroChart() {
       >
         <defs>
           <linearGradient id="heroFill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="rgba(57, 255, 20, 0.15)" />
-            <stop offset="100%" stopColor="rgba(57, 255, 20, 0)" />
+            <stop offset="0%" stopColor="rgba(188, 19, 254, 0.15)" />
+            <stop offset="100%" stopColor="rgba(188, 19, 254, 0)" />
           </linearGradient>
           <linearGradient id="heroStroke" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0%" stopColor="rgba(6, 182, 212, 0.5)" />
-            <stop offset="50%" stopColor="rgba(57, 255, 20, 0.6)" />
+            <stop offset="50%" stopColor="rgba(188, 19, 254, 0.6)" />
             <stop offset="100%" stopColor="rgba(139, 92, 246, 0.4)" />
           </linearGradient>
           <filter id="chartGlow">
@@ -274,7 +274,7 @@ function HeroChart() {
           cx="1200"
           cy="20"
           r="5"
-          fill="#39FF14"
+          fill="#BC13FE"
           filter="url(#chartGlow)"
           initial={{ opacity: 0, scale: 0 }}
           animate={{ opacity: [0, 1, 1], scale: [0, 1.5, 1] }}
@@ -287,13 +287,13 @@ function HeroChart() {
 
 function FloatingOrbs() {
   const orbs = [
-    { size: 4, x: "15%", y: "20%", color: "#39FF14", delay: 0 },
+    { size: 4, x: "15%", y: "20%", color: "#BC13FE", delay: 0 },
     { size: 3, x: "80%", y: "30%", color: "#06B6D4", delay: 0.5 },
     { size: 5, x: "60%", y: "70%", color: "#8B5CF6", delay: 1 },
-    { size: 3, x: "25%", y: "65%", color: "#39FF14", delay: 1.5 },
+    { size: 3, x: "25%", y: "65%", color: "#BC13FE", delay: 1.5 },
     { size: 4, x: "90%", y: "55%", color: "#F59E0B", delay: 2 },
     { size: 2, x: "45%", y: "15%", color: "#06B6D4", delay: 0.8 },
-    { size: 3, x: "70%", y: "85%", color: "#39FF14", delay: 1.2 },
+    { size: 3, x: "70%", y: "85%", color: "#BC13FE", delay: 1.2 },
     { size: 2, x: "5%", y: "45%", color: "#8B5CF6", delay: 0.3 },
   ];
 
@@ -384,7 +384,7 @@ function CandlestickBackground() {
         {candles.map((c, i) => {
           const bodyTop = Math.min(c.open, c.close);
           const bodyHeight = Math.abs(c.close - c.open);
-          const color = c.green ? "rgba(57, 255, 20, 0.9)" : "rgba(239, 68, 68, 0.7)";
+          const color = c.green ? "rgba(188, 19, 254, 0.9)" : "rgba(239, 68, 68, 0.7)";
           return (
             <motion.g
               key={i}
@@ -440,10 +440,10 @@ function AnimatedCounter({ value, suffix = "", decimals = 0 }: { value: number; 
 
 function SectionDivider({ color = "neon" }: { color?: string }) {
   const colorMap: Record<string, string> = {
-    neon: "rgba(57, 255, 20, 0.3)",
+    neon: "rgba(188, 19, 254, 0.3)",
     cyan: "rgba(6, 182, 212, 0.3)",
     purple: "rgba(139, 92, 246, 0.3)",
-    multi: "rgba(57, 255, 20, 0.3)",
+    multi: "rgba(188, 19, 254, 0.3)",
   };
   const c = colorMap[color] || colorMap.neon;
 
@@ -463,7 +463,7 @@ function SectionDivider({ color = "neon" }: { color?: string }) {
   );
 }
 
-function SectionBadge({ children, color = "#39FF14" }: { children: React.ReactNode; color?: string }) {
+function SectionBadge({ children, color = "#BC13FE" }: { children: React.ReactNode; color?: string }) {
   return (
     <div
       className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-6"
@@ -550,7 +550,7 @@ export default function LandingPage() {
       <nav className="fixed top-0 w-full z-50 bg-dark/70 backdrop-blur-2xl border-b border-white/[0.04]">
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center">
-            <img src="/logo_dark.png" alt="EulerX" className="h-8 w-auto" />
+            <img src="https://res.cloudinary.com/dgzxh3ccq/image/upload/v1796486587/5_q7zxsy.jpg" alt="StackAlpha" className="h-8 w-auto" />
           </div>
           <div className="hidden md:flex items-center gap-8">
             {[
@@ -628,7 +628,7 @@ export default function LandingPage() {
               className="flex flex-wrap items-center gap-3 mb-12"
             >
               {[
-                { label: "Non-Custodial", color: "#39FF14" },
+                { label: "Non-Custodial", color: "#BC13FE" },
                 { label: "Multi-Exchange", color: "#F59E0B" },
                 { label: "On-Chain Verified", color: "#06B6D4" },
                 { label: "AI Execution", color: "#8B5CF6" },
@@ -739,7 +739,7 @@ export default function LandingPage() {
               transition={{ delay: 0.2, duration: 0.6 }}
             >
               <p className="text-lg text-gray-400 mb-8 leading-relaxed">
-                EulerX is engineered for participants who value structure, transparency,
+                StackAlpha is engineered for participants who value structure, transparency,
                 and risk-managed execution over speculative noise.
               </p>
 
@@ -769,7 +769,7 @@ export default function LandingPage() {
                 transition={{ delay: 0.6 }}
               >
                 <p className="text-3xl md:text-4xl font-bold text-gradient mb-4">
-                  EulerX is infrastructure.
+                  StackAlpha is infrastructure.
                 </p>
               </motion.div>
             </motion.div>
@@ -1079,7 +1079,7 @@ export default function LandingPage() {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               {[
-                { label: "Strategy-tagged", color: "#39FF14" },
+                { label: "Strategy-tagged", color: "#BC13FE" },
                 { label: "Time-stamped", color: "#06B6D4" },
                 { label: "Blockchain-verifiable", color: "#8B5CF6" },
                 { label: "Performance-logged", color: "#F59E0B" },
@@ -1109,7 +1109,7 @@ export default function LandingPage() {
           <motion.div
             className="absolute w-[700px] h-[700px] rounded-full"
             style={{
-              background: "radial-gradient(circle, rgba(57, 255, 20, 0.05) 0%, transparent 70%)",
+              background: "radial-gradient(circle, rgba(188, 19, 254, 0.05) 0%, transparent 70%)",
               left: "50%",
               top: "50%",
               x: "-50%",
@@ -1245,7 +1245,7 @@ export default function LandingPage() {
                 Capital <span className="text-gradient-cyan">Sovereignty</span>
               </h2>
               <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-                EulerX does not hold, pool, or manage user funds.
+                StackAlpha does not hold, pool, or manage user funds.
                 Users retain full wallet control at all times.
               </p>
             </motion.div>
@@ -1307,7 +1307,7 @@ export default function LandingPage() {
                 Every Trade is <span className="text-gradient-purple">Verifiable</span>
               </h2>
               <p className="text-gray-400 leading-relaxed mb-8">
-                Every deployment cycle produces auditable records. EulerX does not obscure
+                Every deployment cycle produces auditable records. StackAlpha does not obscure
                 execution &mdash; it exposes it. Trust is earned through verifiability.
               </p>
 
@@ -1354,11 +1354,11 @@ export default function LandingPage() {
 
                   <div className="space-y-4">
                     {[
-                      { label: "Strategy", value: "Moderate — Balanced Growth", color: "#39FF14" },
+                      { label: "Strategy", value: "Moderate — Balanced Growth", color: "#BC13FE" },
                       { label: "Direction", value: "LONG — ETH/USDC", color: "#06B6D4" },
                       { label: "Entry", value: "$3,891.55", color: "#fff" },
                       { label: "Leverage", value: "3.0x", color: "#F59E0B" },
-                      { label: "Status", value: "Verified On-Chain", color: "#39FF14" },
+                      { label: "Status", value: "Verified On-Chain", color: "#BC13FE" },
                     ].map((row, i) => (
                       <motion.div
                         key={row.label}
@@ -1410,7 +1410,7 @@ export default function LandingPage() {
               Earn Lifetime Commissions
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto text-sm leading-relaxed">
-              Refer users to EulerX and earn recurring commissions from the $100/month subscription.
+              Refer users to StackAlpha and earn recurring commissions from the $100/month subscription.
               Earn $25/month on each direct active subscriber, with deeper levels unlocked as your rank grows.
             </p>
           </motion.div>
@@ -1570,7 +1570,7 @@ export default function LandingPage() {
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </Button>
                 </Link>
-                <a href="mailto:ambassadors@eulerx.io">
+                <a href="mailto:ambassadors@stackalpha.xyz">
                   <Button variant="ghost" className="w-full sm:w-auto text-amber-400 border-amber-500/20 hover:bg-amber-500/10">
                     Apply Now
                   </Button>
@@ -1643,12 +1643,12 @@ export default function LandingPage() {
           <svg className="absolute bottom-0 w-full h-[50%]" viewBox="0 0 1200 300" preserveAspectRatio="none" fill="none">
             <defs>
               <linearGradient id="ctaFill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="rgba(57, 255, 20, 0.15)" />
-                <stop offset="100%" stopColor="rgba(57, 255, 20, 0)" />
+                <stop offset="0%" stopColor="rgba(188, 19, 254, 0.15)" />
+                <stop offset="100%" stopColor="rgba(188, 19, 254, 0)" />
               </linearGradient>
               <linearGradient id="ctaStroke" x1="0" y1="0" x2="1" y2="0">
                 <stop offset="0%" stopColor="rgba(6, 182, 212, 0.4)" />
-                <stop offset="50%" stopColor="rgba(57, 255, 20, 0.5)" />
+                <stop offset="50%" stopColor="rgba(188, 19, 254, 0.5)" />
                 <stop offset="100%" stopColor="rgba(139, 92, 246, 0.3)" />
               </linearGradient>
             </defs>
@@ -1712,7 +1712,7 @@ export default function LandingPage() {
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 mb-8">
             <div>
               <div className="mb-3">
-                <img src="/logo_dark.png" alt="EulerX" className="h-10 w-auto" />
+                <img src="https://res.cloudinary.com/dgzxh3ccq/image/upload/v1796486587/5_q7zxsy.jpg" alt="StackAlpha" className="h-10 w-auto" />
               </div>
               <p className="text-xs text-gray-600 max-w-sm leading-relaxed">
                 Multi-exchange AI execution infrastructure across HyperLiquid and Bybit.
@@ -1735,7 +1735,7 @@ export default function LandingPage() {
 
           <div className="border-t border-white/[0.04] pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
             <span className="text-xs text-gray-700">
-              &copy; {new Date().getFullYear()} EulerX &mdash; Digital Asset Execution Infrastructure
+              &copy; {new Date().getFullYear()} StackAlpha &mdash; Digital Asset Execution Infrastructure
             </span>
             <div className="flex items-center gap-3">
               <div className="flex items-center gap-2">

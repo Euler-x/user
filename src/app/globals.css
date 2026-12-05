@@ -13,8 +13,8 @@
   body {
     @apply bg-dark text-white font-sans antialiased;
     background-image:
-      linear-gradient(rgba(57, 255, 20, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(57, 255, 20, 0.03) 1px, transparent 1px);
+      linear-gradient(rgba(188, 19, 254, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(188, 19, 254, 0.03) 1px, transparent 1px);
     background-size: 40px 40px;
   }
 
@@ -33,7 +33,7 @@
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #39FF14;
+    background: #BC13FE;
   }
 }
 
@@ -59,7 +59,7 @@
   }
 
   .text-gradient-multi {
-    background: linear-gradient(135deg, #39FF14 0%, #06B6D4 50%, #8B5CF6 100%);
+    background: linear-gradient(135deg, #BC13FE 0%, #06B6D4 50%, #8B5CF6 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -87,10 +87,10 @@
   .aurora-bg {
     background: linear-gradient(
       135deg,
-      rgba(57, 255, 20, 0.08) 0%,
+      rgba(188, 19, 254, 0.08) 0%,
       rgba(6, 182, 212, 0.06) 25%,
       rgba(139, 92, 246, 0.06) 50%,
-      rgba(57, 255, 20, 0.04) 75%,
+      rgba(188, 19, 254, 0.04) 75%,
       rgba(6, 182, 212, 0.08) 100%
     );
     background-size: 400% 400%;
@@ -112,10 +112,10 @@
     padding: 1px;
     background: linear-gradient(
       135deg,
-      rgba(57, 255, 20, 0.3),
+      rgba(188, 19, 254, 0.3),
       rgba(6, 182, 212, 0.2),
       rgba(139, 92, 246, 0.2),
-      rgba(57, 255, 20, 0.1)
+      rgba(188, 19, 254, 0.1)
     );
     -webkit-mask:
       linear-gradient(#fff 0 0) content-box,

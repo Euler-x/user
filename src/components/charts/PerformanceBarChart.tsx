@@ -75,7 +75,7 @@ function CustomTooltip({ active, payload, label }: any) {
   return (
     <div className="rounded-lg border border-white/10 bg-[#1a1a2e] px-3 py-2 shadow-xl text-xs">
       <p className="text-gray-400 mb-1">{label}</p>
-      <p className="font-semibold" style={{ color: pos ? "#39FF14" : "#F87171" }}>
+      <p className="font-semibold" style={{ color: pos ? "#BC13FE" : "#F87171" }}>
         {pos ? "+" : ""}
         {entry.pnl_pct.toFixed(2)}%
       </p>

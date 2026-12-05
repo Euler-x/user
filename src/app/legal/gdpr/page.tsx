@@ -34,7 +34,7 @@ export default function GDPRPage() {
               </h2>
               <p>
                 This Data Processing Agreement (&quot;DPA&quot;) supplements the
-                EulerX Privacy Policy and outlines how EulerX (&quot;Data
+                StackAlpha Privacy Policy and outlines how StackAlpha (&quot;Data
                 Controller,&quot; &quot;we,&quot; &quot;us,&quot; or
                 &quot;our&quot;) processes personal data in compliance with the
                 General Data Protection Regulation (EU) 2016/679
@@ -43,12 +43,12 @@ export default function GDPRPage() {
               <p className="mt-3">
                 This DPA applies to all individuals located in the European
                 Economic Area (EEA), the United Kingdom, and Switzerland whose
-                personal data is processed by EulerX in connection with the
+                personal data is processed by StackAlpha in connection with the
                 provision of our automated cryptocurrency trading platform and
                 related services (the &quot;Service&quot;).
               </p>
               <p className="mt-3">
-                EulerX acts as the Data Controller for the personal data
+                StackAlpha acts as the Data Controller for the personal data
                 collected directly from users. Where we engage third-party
                 service providers to process data on our behalf, those providers
                 act as Data Processors and are bound by appropriate data
@@ -75,7 +75,7 @@ export default function GDPRPage() {
                 <li>
                   <strong className="text-gray-200">Data Controller:</strong>{" "}
                   The entity that determines the purposes and means of processing
-                  personal data. In this context, EulerX is the Data Controller.
+                  personal data. In this context, StackAlpha is the Data Controller.
                 </li>
                 <li>
                   <strong className="text-gray-200">Data Processor:</strong> An
@@ -470,10 +470,10 @@ export default function GDPRPage() {
                 <p className="mt-2">
                   Email:{" "}
                   <a
-                    href="mailto:dpo@eulerx.io"
+                    href="mailto:dpo@stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    dpo@eulerx.io
+                    dpo@stackalpha.xyz
                   </a>
                 </p>
               </div>
@@ -482,7 +482,7 @@ export default function GDPRPage() {
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
                 <li>
-                  Your name and the email address associated with your EulerX
+                  Your name and the email address associated with your StackAlpha
                   account
                 </li>
                 <li>
@@ -684,7 +684,7 @@ export default function GDPRPage() {
                 13. Data Protection Officer
               </h2>
               <p>
-                EulerX has appointed a Data Protection Officer (DPO) to oversee
+                StackAlpha has appointed a Data Protection Officer (DPO) to oversee
                 our GDPR compliance and serve as a point of contact for data
                 subjects and supervisory authorities.
               </p>
@@ -695,10 +695,10 @@ export default function GDPRPage() {
                 <p className="mt-2">
                   Email:{" "}
                   <a
-                    href="mailto:dpo@eulerx.io"
+                    href="mailto:dpo@stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    dpo@eulerx.io
+                    dpo@stackalpha.xyz
                   </a>
                 </p>
               </div>
@@ -731,7 +731,7 @@ export default function GDPRPage() {
                 14. Compliance &amp; Certifications
               </h2>
               <p>
-                EulerX is committed to maintaining the highest standards of data
+                StackAlpha is committed to maintaining the highest standards of data
                 protection compliance. Our compliance program includes:
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
@@ -784,10 +784,10 @@ export default function GDPRPage() {
                 your data protection rights, please contact our Data Protection
                 Officer at{" "}
                 <a
-                  href="mailto:dpo@eulerx.io"
+                  href="mailto:dpo@stackalpha.xyz"
                   className="text-neon hover:underline"
                 >
-                  dpo@eulerx.io
+                  dpo@stackalpha.xyz
                 </a>
                 .
               </p>

@@ -114,7 +114,7 @@ export default function MobileNav({ isOpen, onClose }: MobileNavProps) {
             >
               <div className="flex items-center justify-between px-6 pt-6 pb-4">
                 <Link href="/dashboard" onClick={onClose} className="flex items-center">
-                  <img src="/logo_dark.png" alt="EulerX" className="h-8 w-auto" />
+                  <img src="https://res.cloudinary.com/dgzxh3ccq/image/upload/v1796486587/5_q7zxsy.jpg" alt="StackAlpha" className="h-8 w-auto" />
                 </Link>
                 <button
                   onClick={onClose}

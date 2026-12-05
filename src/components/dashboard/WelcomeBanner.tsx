@@ -44,7 +44,7 @@ export default function WelcomeBanner() {
           </div>
           <div className="flex-1">
             <h2 className="text-base font-semibold text-white mb-1">
-              Welcome to EulerX
+              Welcome to StackAlpha
             </h2>
             <p className="text-xs text-gray-400 leading-relaxed max-w-xl mb-3">
               Your AI-powered trading engine is ready. Connect your wallet, create

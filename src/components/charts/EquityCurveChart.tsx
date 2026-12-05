@@ -39,7 +39,7 @@ export default function EquityCurveChart({ data, height = 300 }: EquityCurveChar
   }
 
   const isPositive = data[data.length - 1]?.cumulative_pnl >= 0;
-  const color = isPositive ? "#39FF14" : "#F87171";
+  const color = isPositive ? "#BC13FE" : "#F87171";
 
   return (
     <ResponsiveContainer width="100%" height={height}>

@@ -365,7 +365,7 @@ export default function SettingsPage() {
                     </div>
                     <div className="flex items-center gap-2 text-xs text-gray-500">
                       <Ban className="h-3 w-3 text-neon/60" />
-                      <span>EulerX cannot transfer, withdraw, or move your funds</span>
+                      <span>StackAlpha cannot transfer, withdraw, or move your funds</span>
                     </div>
                   </div>
 
@@ -437,7 +437,7 @@ export default function SettingsPage() {
               ) : (
                 <div className="mt-4 space-y-5">
                   <p className="text-sm text-gray-400">
-                    Connect your Hyperliquid wallet to enable automated trading via the ATE (Automated Trading Engine). EulerX is fully non-custodial — your funds always remain in your own Hyperliquid wallet.
+                    Connect your Hyperliquid wallet to enable automated trading via the ATE (Automated Trading Engine). StackAlpha is fully non-custodial — your funds always remain in your own Hyperliquid wallet.
                   </p>
 
                   <div className="bg-neon/5 border border-neon/10 rounded-lg p-4 space-y-3">
@@ -653,7 +653,7 @@ export default function SettingsPage() {
                 <div className="mt-4 space-y-5">
                   <p className="text-sm text-gray-400">
                     Connect your Bybit account to enable automated trading on Bybit perpetual futures.
-                    EulerX will use your API key to execute AI-generated signals.
+                    StackAlpha will use your API key to execute AI-generated signals.
                   </p>
 
                   <div className="bg-orange-500/5 border border-orange-500/10 rounded-lg p-4 space-y-3">
@@ -833,7 +833,7 @@ export default function SettingsPage() {
                 <div className="mt-4 space-y-5">
                   <p className="text-sm text-gray-400">
                     Connect your Binance account to enable automated trading on Binance USDⓈ-M perpetual futures.
-                    EulerX will use your API key to execute AI-generated signals.
+                    StackAlpha will use your API key to execute AI-generated signals.
                   </p>
 
                   <div className="bg-yellow-500/5 border border-yellow-500/10 rounded-lg p-4 space-y-3">
@@ -855,7 +855,7 @@ export default function SettingsPage() {
                       </div>
                       <div className="flex items-start gap-2.5">
                         <div className="flex items-center justify-center h-5 w-5 rounded-full bg-yellow-500/10 text-yellow-400 text-[10px] font-bold shrink-0">4</div>
-                        <p className="text-xs text-gray-400">If IP restrictions are enabled, whitelist the EulerX server IP before connecting. Testnet and mainnet use separate API keys.</p>
+                        <p className="text-xs text-gray-400">If IP restrictions are enabled, whitelist the StackAlpha server IP before connecting. Testnet and mainnet use separate API keys.</p>
                       </div>
                       <div className="flex items-start gap-2.5">
                         <div className="flex items-center justify-center h-5 w-5 rounded-full bg-yellow-500/10 text-yellow-400 text-[10px] font-bold shrink-0">5</div>

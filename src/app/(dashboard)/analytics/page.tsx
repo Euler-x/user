@@ -186,7 +186,7 @@ export default function AnalyticsPage() {
                 </p>
                 <p
                   className="text-5xl font-bold tracking-tight mt-2"
-                  style={{ color: returnPositive ? "#39FF14" : "#F87171" }}
+                  style={{ color: returnPositive ? "#BC13FE" : "#F87171" }}
                 >
                   {returnPositive ? "+" : ""}{returnPct.toFixed(2)}%
                 </p>
@@ -217,7 +217,7 @@ export default function AnalyticsPage() {
                 <p className="text-[10px] uppercase tracking-wider text-gray-500">Net Profit / Loss</p>
                 <p
                   className="text-lg font-semibold mt-1"
-                  style={{ color: (overview?.total_pnl ?? 0) >= 0 ? "#39FF14" : "#F87171" }}
+                  style={{ color: (overview?.total_pnl ?? 0) >= 0 ? "#BC13FE" : "#F87171" }}
                 >
                   {(overview?.total_pnl ?? 0) >= 0 ? "+" : ""}
                   {formatCurrency(Math.abs(overview?.total_pnl ?? 0))}
@@ -282,7 +282,7 @@ export default function AnalyticsPage() {
                   return (
                     <div key={r.label} className="rounded-xl border border-white/[0.06] bg-white/[0.02] p-4 text-center">
                       <p className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">{r.label}</p>
-                      <p className="text-2xl font-bold" style={{ color: r.value === 0 ? "#6b7280" : pos ? "#39FF14" : "#F87171" }}>
+                      <p className="text-2xl font-bold" style={{ color: r.value === 0 ? "#6b7280" : pos ? "#BC13FE" : "#F87171" }}>
                         {pos && r.value !== 0 ? "+" : ""}{r.value.toFixed(2)}%
                       </p>
                     </div>
@@ -300,7 +300,7 @@ export default function AnalyticsPage() {
                 </div>
                 <div>
                   <p className="text-[10px] uppercase tracking-wider text-gray-500">Avg Per Trade</p>
-                  <p className="mt-1 text-sm font-medium" style={{ color: (overview.avg_trade_pnl ?? 0) >= 0 ? "#39FF14" : "#F87171" }}>
+                  <p className="mt-1 text-sm font-medium" style={{ color: (overview.avg_trade_pnl ?? 0) >= 0 ? "#BC13FE" : "#F87171" }}>
                     {(overview.avg_trade_pnl ?? 0) >= 0 ? "+" : ""}{formatCurrency(Math.abs(overview.avg_trade_pnl ?? 0))}
                   </p>
                 </div>

@@ -25,7 +25,7 @@ export const useOnboardingStore = create<OnboardingState>()(
         }),
     }),
     {
-      name: "eulerx-onboarding",
+      name: "stackalpha-onboarding",
     }
   )
 );

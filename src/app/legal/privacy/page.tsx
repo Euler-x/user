@@ -30,16 +30,16 @@ export default function PrivacyPolicyPage() {
                 1. Introduction
               </h2>
               <p>
-                EulerX (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;)
+                StackAlpha (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;)
                 respects your privacy and is committed to protecting your
                 personal data. This Privacy Policy explains how we collect, use,
                 disclose, and safeguard your information when you use our
                 platform at{" "}
                 <a
-                  href="https://www.eulerx.io"
+                  href="https://www.stackalpha.xyz"
                   className="text-neon hover:underline"
                 >
-                  www.eulerx.io
+                  www.stackalpha.xyz
                 </a>
                 , our APIs, applications, and related services (collectively, the
                 &quot;Service&quot;).
@@ -440,10 +440,10 @@ export default function PrivacyPolicyPage() {
               <p className="mt-3">
                 To exercise any of these rights, please contact us at{" "}
                 <a
-                  href="mailto:privacy@eulerx.io"
+                  href="mailto:privacy@stackalpha.xyz"
                   className="text-neon hover:underline"
                 >
-                  privacy@eulerx.io
+                  privacy@stackalpha.xyz
                 </a>
                 . We will respond to your request within 30 days.
               </p>
@@ -550,10 +550,10 @@ export default function PrivacyPolicyPage() {
                 If you are a parent or guardian and believe your child has
                 provided us with personal information, please contact us at{" "}
                 <a
-                  href="mailto:privacy@eulerx.io"
+                  href="mailto:privacy@stackalpha.xyz"
                   className="text-neon hover:underline"
                 >
-                  privacy@eulerx.io
+                  privacy@stackalpha.xyz
                 </a>{" "}
                 so we can take appropriate action.
               </p>
@@ -629,32 +629,32 @@ export default function PrivacyPolicyPage() {
                 Privacy Policy or our data practices, please contact us:
               </p>
               <div className="mt-4 p-4 bg-dark-300/50 rounded-lg border border-white/5">
-                <p className="text-white font-medium">EulerX Privacy Team</p>
+                <p className="text-white font-medium">StackAlpha Privacy Team</p>
                 <p className="mt-2">
                   General Privacy Inquiries:{" "}
                   <a
-                    href="mailto:privacy@eulerx.io"
+                    href="mailto:privacy@stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    privacy@eulerx.io
+                    privacy@stackalpha.xyz
                   </a>
                 </p>
                 <p className="mt-1">
                   Data Protection Officer:{" "}
                   <a
-                    href="mailto:dpo@eulerx.io"
+                    href="mailto:dpo@stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    dpo@eulerx.io
+                    dpo@stackalpha.xyz
                   </a>
                 </p>
                 <p className="mt-1">
                   Website:{" "}
                   <a
-                    href="https://www.eulerx.io"
+                    href="https://www.stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    www.eulerx.io
+                    www.stackalpha.xyz
                   </a>
                 </p>
               </div>

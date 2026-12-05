@@ -64,7 +64,7 @@ export const useNotificationStore = create<NotificationState>()(
       clearAll: () => set({ notifications: [], unreadCount: 0 }),
     }),
     {
-      name: "eulerx-notifications",
+      name: "stackalpha-notifications",
       partialize: (state) => ({ notifications: state.notifications }),
       onRehydrateStorage: () => (state) => {
         if (state) {

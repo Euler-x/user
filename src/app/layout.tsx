@@ -5,7 +5,7 @@ import TawkToWidget from "@/components/chat/TawkToWidget";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "EulerX Network — AI-Powered Automated Trading",
+  title: "StackAlpha Network — AI-Powered Automated Trading",
   description:
     "Non-custodial AI-driven automated trading infrastructure. Connect your wallet and let AI manage your strategies.",
   icons: {

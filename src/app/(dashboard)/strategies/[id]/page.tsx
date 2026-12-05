@@ -22,7 +22,7 @@ import type { Strategy, StrategyUpdate, RiskProfile, StrategyTimeframe } from "@
 
 const STRATEGY_COLORS: Record<string, { color: string; icon: typeof Shield }> = {
   conservative: { color: "#3B82F6", icon: Shield },
-  moderate: { color: "#39FF14", icon: TrendingUp },
+  moderate: { color: "#BC13FE", icon: TrendingUp },
   aggressive: { color: "#F59E0B", icon: Flame },
 };
 
@@ -86,7 +86,7 @@ export default function StrategyDetailPage() {
   if (!strategy)
     return <div className="text-center text-gray-500 py-20">Strategy not found</div>;
 
-  const theme = STRATEGY_COLORS[strategy.strategy_type] || { color: "#39FF14", icon: Zap };
+  const theme = STRATEGY_COLORS[strategy.strategy_type] || { color: "#BC13FE", icon: Zap };
   const Icon = theme.icon;
   const color = theme.color;
 

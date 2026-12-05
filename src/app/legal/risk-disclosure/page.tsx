@@ -21,7 +21,7 @@ export default function RiskDisclosurePage() {
           </h1>
           <p className="text-gray-400 text-sm mb-8">
             Please read this Risk Disclosure statement carefully before using the
-            EulerX platform.
+            StackAlpha platform.
           </p>
 
           <div className="p-4 bg-yellow-400/10 border border-yellow-400/20 rounded-lg mb-8">
@@ -29,7 +29,7 @@ export default function RiskDisclosurePage() {
               Trading cryptocurrency involves significant risk. You may lose some
               or all of your invested capital. The information provided on this
               platform does not constitute investment advice, financial advice,
-              trading advice, or any other sort of advice. EulerX does not
+              trading advice, or any other sort of advice. StackAlpha does not
               recommend that any cryptocurrency should be bought, sold, or held
               by you.
             </p>
@@ -165,7 +165,7 @@ export default function RiskDisclosurePage() {
                 2.1 Smart Contract Risk
               </h3>
               <p>
-                EulerX connects to Hyperliquid DEX, which operates on smart
+                StackAlpha connects to Hyperliquid DEX, which operates on smart
                 contract technology. Smart contracts carry inherent risks:
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
@@ -182,7 +182,7 @@ export default function RiskDisclosurePage() {
                   functioning of smart contracts
                 </li>
                 <li>
-                  EulerX has no control over the smart contracts of third-party
+                  StackAlpha has no control over the smart contracts of third-party
                   platforms and cannot guarantee their security or functionality
                 </li>
               </ul>
@@ -222,7 +222,7 @@ export default function RiskDisclosurePage() {
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
                 <li>
-                  Scheduled or unscheduled maintenance of the EulerX platform,
+                  Scheduled or unscheduled maintenance of the StackAlpha platform,
                   the exchange, or underlying infrastructure
                 </li>
                 <li>
@@ -414,7 +414,7 @@ export default function RiskDisclosurePage() {
                 <li>
                   New laws or regulations could restrict or prohibit
                   cryptocurrency trading, automated trading, or the use of
-                  services like EulerX in your jurisdiction
+                  services like StackAlpha in your jurisdiction
                 </li>
                 <li>
                   Regulatory changes may occur without warning and may have
@@ -447,7 +447,7 @@ export default function RiskDisclosurePage() {
                   and ensuring compliance with applicable tax laws
                 </li>
                 <li>
-                  EulerX does not provide tax advice and does not generate tax
+                  StackAlpha does not provide tax advice and does not generate tax
                   reports
                 </li>
               </ul>
@@ -478,7 +478,7 @@ export default function RiskDisclosurePage() {
                 4.4 Exchange Regulatory Risk
               </h3>
               <p>
-                The exchanges and platforms that EulerX connects to are also
+                The exchanges and platforms that StackAlpha connects to are also
                 subject to regulatory risk:
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
@@ -557,11 +557,11 @@ export default function RiskDisclosurePage() {
               </h3>
               <p>
                 As with any business, there are risks related to the continued
-                operation of EulerX:
+                operation of StackAlpha:
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
                 <li>
-                  EulerX may cease operations, modify services, or be acquired
+                  StackAlpha may cease operations, modify services, or be acquired
                 </li>
                 <li>
                   Key personnel changes could affect the quality or continuity of
@@ -626,7 +626,7 @@ export default function RiskDisclosurePage() {
                 7. Risk Management Recommendations
               </h2>
               <p>
-                While EulerX provides tools and features to help manage risk, the
+                While StackAlpha provides tools and features to help manage risk, the
                 responsibility for risk management ultimately rests with you. We
                 strongly recommend:
               </p>
@@ -698,7 +698,7 @@ export default function RiskDisclosurePage() {
                 8. Risk Acknowledgment &amp; Acceptance
               </h2>
               <p className="text-yellow-400/90 font-medium">
-                By using the EulerX platform, you acknowledge that you have read,
+                By using the StackAlpha platform, you acknowledge that you have read,
                 understood, and accept all of the risks described in this Risk
                 Disclosure document.
               </p>
@@ -728,7 +728,7 @@ export default function RiskDisclosurePage() {
                   where appropriate before using the Service
                 </li>
                 <li>
-                  EulerX bears no responsibility for losses incurred through the
+                  StackAlpha bears no responsibility for losses incurred through the
                   use of the Platform
                 </li>
               </ul>
@@ -740,12 +740,12 @@ export default function RiskDisclosurePage() {
                 9. Regulatory Compliance Statement
               </h2>
               <p>
-                EulerX operates as a technology platform providing automated
+                StackAlpha operates as a technology platform providing automated
                 trading tools. The following regulatory disclosures apply:
               </p>
               <ul className="list-disc list-inside space-y-1 ml-4 text-gray-400 mt-2">
                 <li>
-                  EulerX is not a registered broker-dealer, investment advisor,
+                  StackAlpha is not a registered broker-dealer, investment advisor,
                   or financial institution in any jurisdiction
                 </li>
                 <li>
@@ -781,12 +781,12 @@ export default function RiskDisclosurePage() {
                     Not Investment Advice
                   </p>
                   <p className="text-gray-400">
-                    Nothing on the EulerX platform constitutes investment advice,
+                    Nothing on the StackAlpha platform constitutes investment advice,
                     financial advice, trading advice, or any other form of advice.
                     The content of the Platform, including trading signals,
                     performance data, and strategy descriptions, is provided for
                     informational purposes only. You should not treat any of the
-                    Platform&apos;s content as advice. EulerX does not recommend
+                    Platform&apos;s content as advice. StackAlpha does not recommend
                     that any particular cryptocurrency should be bought, sold, or
                     held by you. Do conduct your own due diligence and consult
                     your financial advisor before making any investment decisions.
@@ -798,7 +798,7 @@ export default function RiskDisclosurePage() {
                     No Guarantee of Performance
                   </p>
                   <p className="text-gray-400">
-                    EulerX makes no guarantee of any kind regarding the
+                    StackAlpha makes no guarantee of any kind regarding the
                     performance of trading strategies, signals, or the Platform
                     as a whole. Past performance, whether actual or simulated, is
                     not a reliable indicator of future performance. There is no
@@ -814,7 +814,7 @@ export default function RiskDisclosurePage() {
                     No Fiduciary Duty
                   </p>
                   <p className="text-gray-400">
-                    EulerX does not owe any fiduciary duty to any user. We do not
+                    StackAlpha does not owe any fiduciary duty to any user. We do not
                     act as your financial advisor, trustee, agent, or broker. Our
                     relationship with you is governed solely by these Terms and
                     our Terms of Service. We do not have a duty to act in your
@@ -833,27 +833,27 @@ export default function RiskDisclosurePage() {
               </h2>
               <p>
                 If you have any questions about the risks associated with using
-                EulerX, or if you need clarification on any aspect of this Risk
+                StackAlpha, or if you need clarification on any aspect of this Risk
                 Disclosure, please do not hesitate to contact us:
               </p>
               <div className="mt-4 p-4 bg-dark-300/50 rounded-lg border border-white/5">
-                <p className="text-white font-medium">EulerX Support</p>
+                <p className="text-white font-medium">StackAlpha Support</p>
                 <p className="mt-2">
                   Email:{" "}
                   <a
-                    href="mailto:support@eulerx.io"
+                    href="mailto:support@stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    support@eulerx.io
+                    support@stackalpha.xyz
                   </a>
                 </p>
                 <p className="mt-1">
                   Website:{" "}
                   <a
-                    href="https://www.eulerx.io"
+                    href="https://www.stackalpha.xyz"
                     className="text-neon hover:underline"
                   >
-                    www.eulerx.io
+                    www.stackalpha.xyz
                   </a>
                 </p>
               </div>

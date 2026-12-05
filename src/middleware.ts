@@ -21,7 +21,7 @@ const PROTECTED_PREFIXES = [
 const AUTH_PREFIXES = ["/login", "/register", "/connect"];
 
 // Cookie name kept in sync with authStore.ts
-const SESSION_COOKIE = "eulerx-session";
+const SESSION_COOKIE = "stackalpha-session";
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;

@@ -59,7 +59,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     if (!isAuthenticated && !refreshToken) {
       // Use a hard navigation so the cleared cookie is respected by the
       // middleware. A soft router.replace can be bounced back if the
-      // eulerx-session cookie is still present (e.g. after 7-day expiry race).
+      // stackalpha-session cookie is still present (e.g. after 7-day expiry race).
       if (!redirecting.current) {
         redirecting.current = true;
         useAuthStore.getState().logout();

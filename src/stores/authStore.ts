@@ -5,7 +5,7 @@ import type { User } from "@/types";
 
 // A lightweight non-httpOnly cookie used only so Next.js middleware can
 // detect an active session without accessing localStorage.
-const SESSION_COOKIE = "eulerx-session";
+const SESSION_COOKIE = "stackalpha-session";
 
 function setSessionCookie() {
   if (typeof document === "undefined") return;
@@ -66,7 +66,7 @@ export const useAuthStore = create<AuthState>()(
       },
     }),
     {
-      name: "eulerx-auth",
+      name: "stackalpha-auth",
       partialize: (state) => ({
         user: state.user,
         // accessToken: excluded — kept in memory only (reduces XSS exposure)

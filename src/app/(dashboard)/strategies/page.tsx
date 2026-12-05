@@ -99,7 +99,7 @@ const STRATEGY_PRESETS: StrategyPreset[] = [
     description:
       "Balanced approach to risk management. Utilizes calculated leverage with diversified positions across multiple assets. Suitable for traders seeking moderate exposure.",
     icon: TrendingUp,
-    color: "#39FF14",
+    color: "#BC13FE",
     gradient: "from-neon/20 via-neon/5 to-transparent",
     borderColor: "border-neon/30",
     shadowColor: "shadow-[0_0_30px_rgba(57,255,20,0.15)]",
@@ -1006,7 +1006,7 @@ export default function StrategiesPage() {
             <div className="grid md:grid-cols-2 gap-4">
               {strategies.map((strategy, i) => {
                 const presetMatch = STRATEGY_PRESETS.find((p) => p.id === strategy.strategy_type);
-                const color = presetMatch?.color || "#39FF14";
+                const color = presetMatch?.color || "#BC13FE";
                 const StrategyIcon = presetMatch?.icon || Zap;
 
                 return (

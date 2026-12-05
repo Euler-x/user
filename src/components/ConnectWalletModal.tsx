@@ -60,7 +60,7 @@ export default function ConnectWalletModal({ isOpen, onClose }: ConnectWalletMod
     <Modal isOpen={isOpen} onClose={onClose} title="Connect Hyperliquid Wallet" size="lg">
       <div className="space-y-5 max-h-[70vh] overflow-y-auto pr-1">
         <p className="text-sm text-gray-400">
-          Connect your Hyperliquid wallet to enable automated trading via the ATE. EulerX is fully non-custodial — your funds always remain in your own wallet.
+          Connect your Hyperliquid wallet to enable automated trading via the ATE. StackAlpha is fully non-custodial — your funds always remain in your own wallet.
         </p>
 
         {/* Non-custodial guarantee */}
@@ -79,7 +79,7 @@ export default function ConnectWalletModal({ isOpen, onClose }: ConnectWalletMod
             </div>
             <div className="flex items-start gap-2.5">
               <Lock className="h-4 w-4 text-neon/80 shrink-0 mt-0.5" />
-              <p className="text-xs text-gray-400"><span className="text-gray-300 font-medium">Revoke anytime.</span> Disable the Agent key from Hyperliquid and EulerX loses all access instantly.</p>
+              <p className="text-xs text-gray-400"><span className="text-gray-300 font-medium">Revoke anytime.</span> Disable the Agent key from Hyperliquid and StackAlpha loses all access instantly.</p>
             </div>
           </div>
         </div>

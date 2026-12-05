@@ -9,7 +9,7 @@ interface Message {
 }
 
 const QUICK_CHIPS = [
-  "What is EulerX?",
+  "What is StackAlpha?",
   "How do I connect Bybit?",
   "What plans are available?",
   "Is my money safe?",
@@ -65,7 +65,7 @@ export default function AIChatWidget() {
           {
             role: "assistant",
             content:
-              "I'm temporarily unavailable. Please try again or email support@eulerx.io.",
+              "I'm temporarily unavailable. Please try again or email support@stackalpha.xyz.",
           },
         ]);
       } finally {
@@ -135,7 +135,7 @@ export default function AIChatWidget() {
             </div>
             <div className="flex-1">
               <p className="text-sm font-semibold text-white">
-                EulerX Support
+                StackAlpha Support
               </p>
               <p className="text-[10px] text-gray-400">
                 AI-powered assistant
@@ -167,7 +167,7 @@ export default function AIChatWidget() {
               <div className="space-y-4 pt-4">
                 <div className="rounded-xl bg-dark-300/70 p-4">
                   <p className="text-sm font-medium text-white">
-                    Welcome to EulerX Support
+                    Welcome to StackAlpha Support
                   </p>
                   <p className="mt-1 text-xs text-gray-400">
                     Ask me anything about the platform, plans, connecting your
@@ -232,7 +232,7 @@ export default function AIChatWidget() {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 onKeyDown={handleKeyDown}
-                placeholder="Ask anything about EulerX..."
+                placeholder="Ask anything about StackAlpha..."
                 rows={1}
                 className="flex-1 resize-none rounded-xl border border-white/[0.06] bg-dark-200 px-3 py-2.5 text-[13px] text-white placeholder-gray-500 outline-none transition-colors focus:border-neon/30"
               />
@@ -258,7 +258,7 @@ export default function AIChatWidget() {
             </div>
             <p className="mt-1.5 text-center text-[9px] text-gray-500">
               AI responses may not always be accurate. For critical issues,
-              contact support@eulerx.io
+              contact support@stackalpha.xyz
             </p>
           </div>
         </div>
